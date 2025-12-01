@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    
+        <div id="menu" class="menu">
+            <h1>Ejercicios JavaScript</h1>
+            <button onclick="mostrarEjercicio(1)">1. Adivina el número</button>
+            <button onclick="mostrarEjercicio(2)">2. Suma hasta 100</button>
+            <button onclick="mostrarEjercicio(3)">3. Validar contraseña</button>
+            <button onclick="mostrarEjercicio(4)">4. Cajero automático</button>
+        </div>
+
+    
+        <div id="ejercicio1" class="ejercicio">
+            <h1>Adivina el número (1-10)</h1>
+            <input type="number" id="intento" placeholder="Ingresa un número del 1 al 10" min="1" max="10">
+            <button onclick="adivinar()">Adivinar</button>
+            <div id="output1" class="output"></div>
+            <button class="btn-volver" onclick="volverMenu()">Volver al menú</button>
+        </div>
+
+    
+        <div id="ejercicio2" class="ejercicio">
+            <h1>Suma hasta superar 100</h1>
+            <input type="number" id="numero" placeholder="Ingresa un número">
+            <button onclick="sumar()">Agregar</button>
+            <div id="output2" class="output"></div>
+            <button class="btn-volver" onclick="volverMenu()">Volver al menú</button>
+        </div>
+
+        
+        <div id="ejercicio3" class="ejercicio">
+            <h1>Crear contraseña segura</h1>
+            <p style="font-size: 14px; color: #666; margin-bottom: 10px;">
+                Requisitos: mínimo 8 caracteres, 1 mayúscula, 1 número
+            </p>
+            <input type="text" id="password" placeholder="Ingresa tu contraseña">
+            <button onclick="validarPassword()">Validar</button>
+            <div id="output3" class="output"></div>
+            <button class="btn-volver" onclick="volverMenu()">Volver al menú</button>
+        </div>
+
+    
+        <div id="ejercicio4" class="ejercicio">
+            <h1>Cajero Automático</h1>
+            <p class="info">Saldo actual: $<span id="saldo">1000</span></p>
+            <div style="margin: 20px 0;">
+                <button onclick="retirar()">Retirar</button>
+                <button onclick="depositar()">Depositar</button>
+                <button onclick="consultarSaldo()">Consultar Saldo</button>
+            </div>
+            <div id="output4" class="output"></div>
+            <button class="btn-volver" onclick="volverMenu()">Volver al menú</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
